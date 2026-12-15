@@ -1,0 +1,13 @@
+*.img
+*.bin
+*.apk
+*.bmp
+*.zip
+*.tar
+*.tar.gz
+*.keystore
+*.jks
+adbkey*
+backups/
+tmp/
+.DS_Store
